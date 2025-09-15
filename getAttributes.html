@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>getAttribute Example</title>
+</head>
+<body>
+  <h2>getAttribute Example</h2>
+  <a id="linkExample" href="https://google.com" target="_blank">Visit Google</a>
+  <br />
+  <button onclick="showHref()">Show Link</button>
+
+  <script>
+    function showHref() {
+      const href = document.getElementById("linkExample").getAttribute("href");
+      alert("Link goes to: " + href);
+    }
+  </script>
+</body>
+</html>
